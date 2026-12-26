@@ -6,7 +6,7 @@ Website: [ade.ardata.tech](https://ade.ardata.tech/).
 Where it fits: [ade](https://github.com/better-ade/ade-cli) is the command, [ade-brain](https://github.com/better-ade/ade-brain)
 the hub, [ade-method](https://github.com/better-ade/ade-method) the rules, [ade-skills](https://github.com/better-ade/ade-skills)
 the skills, [ade-secrets](https://github.com/better-ade/ade-secrets) the keys, [ade-terminal](https://github.com/better-ade/ade-terminal)
-the desktop app, and ade-computer (private for now) an isolated Ubuntu desktop with ADE installed.
+the desktop app, and [ade-computer](https://github.com/better-ade/ade-computer) an isolated Ubuntu desktop with ADE installed.
 
 ## Start
 
@@ -65,13 +65,16 @@ Alongside, each usable on its own: [ade-terminal](https://github.com/better-ade/
 
 | Repo | What it is | Release |
 |---|---|---|
-| [ade-cli](https://github.com/better-ade/ade-cli) | The `ade` command: set-up, the workspace of tabs, hub and project commands, updates | 0.2.16 |
-| [ade-brain](https://github.com/better-ade/ade-brain) | The hub template: the orchestrator, memory, journal, Telegram and the `bin/` scripts | 1.0.0 |
-| [ade-method](https://github.com/better-ade/ade-method) | The rules every agent works by, the four core roles and the BMAD v6 settings | 2.2.0 |
+| [ade-cli](https://github.com/better-ade/ade-cli) | The `ade` command: set-up, the workspace of tabs, hub and project commands, updates | 0.2.25 |
+| [ade-brain](https://github.com/better-ade/ade-brain) | The hub template: the orchestrator, memory, journal, Telegram and the `bin/` scripts | 1.6.0 |
+| [ade-method](https://github.com/better-ade/ade-method) | The rules every agent works by, the four core roles and the BMAD v6 settings | 2.4.0 |
 | [ade-agent-registry](https://github.com/better-ade/ade-agent-registry) | Specialist agents, each loaded only when a task needs one | 1.1.0 |
-| [ade-skills](https://github.com/better-ade/ade-skills) | A Claude Code plugin marketplace: git, browser, notes, trackers, the guard | 0.10.0 |
-| [ade-secrets](https://github.com/better-ade/ade-secrets) | A local key store and terminal vault that refuses to run inside an agent session | 0.3.1 |
-| [ade-terminal](https://github.com/better-ade/ade-terminal) | The ADE desktop app for macOS and Linux | 0.25.1 |
+| [ade-skills](https://github.com/better-ade/ade-skills) | A Claude Code plugin marketplace: git, browser, notes, trackers, the guard | 0.14.0 |
+| [ade-secrets](https://github.com/better-ade/ade-secrets) | A local key store and terminal vault that refuses to run inside an agent session | 0.4.0 |
+| [ade-terminal](https://github.com/better-ade/ade-terminal) | The ADE desktop app for macOS and Linux | 0.47.0 |
+| [ade-computer](https://github.com/better-ade/ade-computer) | An isolated Ubuntu desktop in Docker with ADE installed | 0.1.12 |
+| [ade-browser-extension](https://github.com/better-ade/ade-browser-extension) | ADE Browser: a Chrome and Brave extension that lets an ADE agent use a tab you share | 0.2.0 |
+| [ade-mcp](https://github.com/better-ade/ade-mcp) | An MCP server for ADE, planned: no code yet | |
 | [ade-drill](https://github.com/better-ade/ade-drill) | Nightly drills: every suite at main, cross-repo checks, the golden path | 0.1.0 |
 | [ade-website](https://github.com/better-ade/ade-website) | The website | |
 | [.github](https://github.com/better-ade/.github) | Shared CI and release workflows, and the PR and commit templates | |

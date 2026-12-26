@@ -22,8 +22,8 @@ Both take `command` (required), `runs-on` (default `ubuntu-latest`) and `setup` 
 also takes `timeout-minutes` (default 45), `release.yml` also `assets` (files to attach and hash in `release.json`).
 The `v1` tag is today at 1.2.0.
 
-This repo also holds the organisation's profile page, [`profile/README.md`](profile/README.md), which links every
-better-ade repo and the website, [ade.ardata.tech](https://ade.ardata.tech/).
+This repo also holds the organisation's profile page, [`profile/README.md`](profile/README.md), which links the
+better-ade repos and the website, [ade.ardata.tech](https://ade.ardata.tech/).
 
 ## Commit and PR standard (every better-ade repo)
 
