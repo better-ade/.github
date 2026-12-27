@@ -22,43 +22,29 @@ first session; Telegram is optional. In a project of your own, without a hub: `a
 
 ```mermaid
 flowchart TB
-  you(["You"])
-  tg["Telegram (optional)"]
-  subgraph machine["Your machine"]
-    cli["ade (ade-cli)<br/>set-up, hubs, projects, tabs, updates"]
-    subgraph hub["Your hub, made from ade-brain"]
-      orch["Orchestrator<br/>Claude Code at the hub root"]
-      focus["Focus agents<br/>one per project"]
-      mem["Memory, journal, state<br/>and the bin/ scripts"]
-    end
-    proj["Your projects<br/>(your repos)"]
-    gate{"Verification<br/>command"}
-    done(["Done"])
+  subgraph where["Where you work"]
+    direction TB
+    term["ade-terminal<br/>desktop app"]
+    comp["ade-computer<br/>isolated desktop"]
   end
-  method["ade-method<br/>the rules and 4 core roles"]
-  reg["ade-agent-registry<br/>specialists, loaded on demand"]
-  skills["ade-skills<br/>Claude Code plugins"]
-  gh["GitHub<br/>hub and project repos"]
+  cli["ade-cli<br/>the ade command"]
+  subgraph work["What it sets up"]
+    direction LR
+    hub["Your hub, from ade-brain<br/>orchestrator and memory"]
+    proj["Your projects<br/>your own repos"]
+    hub -->|"agents"| proj
+  end
+  subgraph parts["What the agents load"]
+    direction TB
+    method["ade-method<br/>rules and core roles"]
+    reg["ade-agent-registry<br/>specialist agents"]
+    skills["ade-skills<br/>plugins"]
+  end
 
-  you -->|"ade setup, ade work"| cli
-  you -.->|"chat"| tg -.-> orch
-  cli -->|"ade hub new"| hub
-  cli -->|"ade init, ade project add"| proj
-  orch --> focus --> proj
-  orch <--> mem
-  proj --> gate
-  gate -->|"green"| done
-  gate -->|"red"| focus
-  method --> hub
-  method --> proj
-  reg --> proj
-  skills --> hub
-  hub <--> gh
-  proj <--> gh
+  where --> cli --> work --> parts
 ```
 
-Alongside, each usable on its own: [ade-terminal](https://github.com/better-ade/ade-terminal), the desktop app;
-[ade-secrets](https://github.com/better-ade/ade-secrets), a local key store; and
+Alongside, each usable on its own: [ade-secrets](https://github.com/better-ade/ade-secrets), a local key store; and
 [ade-drill](https://github.com/better-ade/ade-drill), which runs every repo's checks at main each night.
 
 ## The repos
